@@ -9923,3 +9923,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-11-29
+
+### ❓ What is the difference between synchronous and asynchronous web services?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
