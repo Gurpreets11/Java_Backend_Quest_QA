@@ -9956,3 +9956,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-01
+
+### ❓ What is an API gateway, and how does it work with web services?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
