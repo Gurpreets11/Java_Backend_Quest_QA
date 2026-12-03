@@ -9978,3 +9978,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-03
+
+### ❓ What are the differences between monolithic and service-oriented architectures?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
