@@ -10000,3 +10000,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-04
+
+### ❓ How do you handle long-running operations in web services?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
