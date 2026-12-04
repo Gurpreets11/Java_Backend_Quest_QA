@@ -9989,3 +9989,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-04
+
+### ❓ How do web services interact with message queues like RabbitMQ or Kafka?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
