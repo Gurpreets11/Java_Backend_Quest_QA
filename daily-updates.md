@@ -10011,3 +10011,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-05
+
+### ❓ What is the role of webhooks in web service design?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
