@@ -10033,3 +10033,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-06
+
+### ❓ How do you manage API documentation for large web services?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
