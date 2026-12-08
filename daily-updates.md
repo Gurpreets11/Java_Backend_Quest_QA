@@ -10077,3 +10077,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-08
+
+### ❓ How do you design a highly available web service?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
