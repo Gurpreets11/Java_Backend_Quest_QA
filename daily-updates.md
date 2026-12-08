@@ -10066,3 +10066,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-08
+
+### ❓ What is the importance of backward compatibility in web services?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
