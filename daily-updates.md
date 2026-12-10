@@ -10110,3 +10110,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-10
+
+### ❓ What is the role of a service registry in SOA?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
