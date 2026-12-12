@@ -10143,3 +10143,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-12
+
+### ❓ How do you implement fault tolerance in web services?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
