@@ -10132,3 +10132,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-12
+
+### ❓ What is service choreography, and how does it differ from orchestration?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
