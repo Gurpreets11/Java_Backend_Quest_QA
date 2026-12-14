@@ -10165,3 +10165,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-14
+
+### ❓ How does GraphQL compare to REST web services?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
