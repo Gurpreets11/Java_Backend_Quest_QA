@@ -10187,3 +10187,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-16
+
+### ❓ What is gRPC, and how does it differ from REST and SOAP?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
