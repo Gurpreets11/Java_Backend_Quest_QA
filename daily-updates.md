@@ -10242,3 +10242,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-17
+
+### ❓ What is the difference between a database and a DBMS?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
