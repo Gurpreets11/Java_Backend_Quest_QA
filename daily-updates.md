@@ -10264,3 +10264,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-18
+
+### ❓ What is a schema in a database?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
