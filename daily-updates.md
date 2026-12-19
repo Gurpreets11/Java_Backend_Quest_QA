@@ -10319,3 +10319,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-19
+
+### ❓ What is the difference between primary key and unique key?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
