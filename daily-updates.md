@@ -10286,3 +10286,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-19
+
+### ❓ What is a primary key?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
