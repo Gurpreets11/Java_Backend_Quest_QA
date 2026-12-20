@@ -10363,3 +10363,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-20
+
+### ❓ What are constraints in a database?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
