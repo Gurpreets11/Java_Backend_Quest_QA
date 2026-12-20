@@ -10341,3 +10341,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-20
+
+### ❓ What are the types of indexes?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
