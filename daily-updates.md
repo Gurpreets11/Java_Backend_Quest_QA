@@ -10440,3 +10440,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-23
+
+### ❓ How do you use the WHERE clause in SQL?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
