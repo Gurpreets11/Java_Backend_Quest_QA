@@ -10451,3 +10451,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-23
+
+### ❓ What is the difference between WHERE and HAVING clauses?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
