@@ -10429,3 +10429,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-23
+
+### ❓ What is a SELECT statement?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
