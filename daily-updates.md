@@ -10473,3 +10473,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-24
+
+### ❓ How does GROUP BY work in SQL?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
