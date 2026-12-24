@@ -10484,3 +10484,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-24
+
+### ❓ What is the difference between INNER JOIN and OUTER JOIN?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
