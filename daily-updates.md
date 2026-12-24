@@ -10462,3 +10462,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-24
+
+### ❓ What are aggregate functions in SQL?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
