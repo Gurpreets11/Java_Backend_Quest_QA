@@ -10495,3 +10495,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-25
+
+### ❓ What is a cross join?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
