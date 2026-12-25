@@ -10506,3 +10506,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-25
+
+### ❓ What is the difference between UNION and UNION ALL?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
