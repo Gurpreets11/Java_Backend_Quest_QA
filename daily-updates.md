@@ -10517,3 +10517,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-25
+
+### ❓ What are subqueries in SQL?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
