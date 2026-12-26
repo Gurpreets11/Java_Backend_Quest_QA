@@ -10528,3 +10528,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-26
+
+### ❓ What are the different types of subqueries?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
