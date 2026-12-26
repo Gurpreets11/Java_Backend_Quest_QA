@@ -10539,3 +10539,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-26
+
+### ❓ What is a correlated subquery?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
