@@ -10550,3 +10550,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-26
+
+### ❓ What is a self-join?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
