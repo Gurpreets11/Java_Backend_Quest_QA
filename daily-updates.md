@@ -10561,3 +10561,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-27
+
+### ❓ What is normalization in databases?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
