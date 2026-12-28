@@ -10594,3 +10594,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-28
+
+### ❓ What is the second normal form (2NF)?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
