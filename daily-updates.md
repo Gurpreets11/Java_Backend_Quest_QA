@@ -10660,3 +10660,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-30
+
+### ❓ When would you use denormalization?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
