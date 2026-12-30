@@ -10649,3 +10649,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-30
+
+### ❓ What are the disadvantages of normalization?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
