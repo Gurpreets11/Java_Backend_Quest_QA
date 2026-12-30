@@ -10671,3 +10671,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2026-12-30
+
+### ❓ What is a transaction in a database?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
