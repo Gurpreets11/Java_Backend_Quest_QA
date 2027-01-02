@@ -10748,3 +10748,14 @@ Answer not found. Please update manually.
 ```
 
 ---
+
+## 🗓️ 2027-01-02
+
+### ❓ What is a phantom read?
+
+**Answer:**
+```
+Answer not found. Please update manually.
+```
+
+---
